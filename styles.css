@@ -1,0 +1,181 @@
+.contactFormContainer {
+    border: 2px solid lightgray;
+    width: 20rem;
+    height: 18rem;
+    padding: 1rem 1rem;
+    margin: 0rem 6rem;
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.loginForm {
+    border: 2px solid lightgray;
+    width: 20rem;
+    height: 20rem;
+    margin: 3rem 7rem;
+    border-radius: 0.3rem;
+}
+
+.formText {
+    padding: 0.1rem 7.5rem;
+}
+
+.fild {
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    width: 8rem;
+    border-radius: 0.3rem;
+}
+
+.filld {
+    display: flex;
+    flex-direction: column;
+    padding: 0rem 5rem;
+    /* border: 1px solid red; */
+    margin: 0rem;
+    padding-right: 3rem;
+}
+
+.loginButton {
+    background-color: oklch(62.3% 0.214 259.815);
+    width: 9rem;
+    padding: 0.5rem;
+    border-radius: 0.3rem;
+    margin: 1rem 0rem;
+}
+
+.text {
+    color: oklch(62.3% 0.214 259.815);
+    padding-left: 0.7rem;
+    margin: 0rem 0rem;
+}
+
+.gallaryContainer {
+    border: 2px solid lightgray;
+    width: 50rem;
+    height: 30rem;
+    margin: 1rem 20rem;
+}
+
+.headerText {
+    padding: 1rem 18rem;
+}
+
+.navbar {
+    display: flex;
+    gap: 3rem;
+    margin: 0rem 8rem;
+    flex-wrap: wrap;
+}
+
+.navItems {
+    list-style: none;
+    background-color: oklch(62.3% 0.214 259.815);
+    padding: 0.5rem 0.9rem;
+    border-radius: 0.3rem;
+}
+
+.photoContainer {
+    /* border: 1px solid red;  */
+    display: flex;
+    padding: 1rem 2rem;
+    flex-wrap: wrap;
+
+}
+
+.photos {
+    /* border: 2px solid pink;  */
+    width: 10rem;
+    height: 10rem;
+    background-color: lightgray;
+    margin: 2rem;
+    border-radius: 0.5rem;
+    /* box-shadow: 2rem;  */
+    box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.2)
+}
+
+.name {
+    color: gray;
+    padding: 3rem
+}
+
+.pricingTablesContainer {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.pricingTables {
+    border: 2px solid lightgray;
+    width: 20rem;
+    height: 20rem;
+    margin: 1rem 5rem;
+}
+
+.tableButton {
+    border: 1px solid black;
+    padding: 0.5rem;
+    margin: 0.5rem 1rem;
+    background-color: white;
+}
+
+.planName {
+    margin: 2px;
+    padding: 0rem 1rem;
+}
+
+.priceBtn {
+    background-color: rgb(250, 245, 245);
+    padding: 0.5rem 1rem;
+    margin: 0rem 1rem;
+}
+
+hr {
+    margin: 0.5rem 1rem;
+}
+
+.tableInfo {
+    padding: 0rem 1rem;
+}
+
+.signUpBtn {
+    background-color: black;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0.3rem;
+}
+
+.reviewOrder {
+    border: 0.4rem solid rgb(72, 206, 72);
+    width: 30rem;
+    height: 38rem;
+    margin: 1rem 10rem;
+    padding: 1rem 1rem;
+    position: absolute;
+    padding-bottom: 0rem;
+    margin-bottom: 0rem;
+}
+
+.quanTotalBox {
+    width: 15rem;
+    display: flex;
+    gap: 0.8rem;
+    position: relative;
+    left: 15rem;
+    bottom: 12.5rem;
+    margin: 0rem 4rem;
+}
+
+.placeOrder {
+    position: relative;
+    bottom: 4rem;
+    left: 1rem;
+}
+
+.placeBtn {
+    background-color: rgb(72, 206, 72);
+    color: white;
+    padding: 1rem 11rem;
+    margin-left: 0rem;
+}

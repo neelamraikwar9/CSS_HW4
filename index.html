@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW4</title>
+    <link href="styles.css" rel="stylesheet">
+    <style>
+        label {
+            font-size: 15px;
+            padding: 0.3rem 0rem;
+
+        }
+
+        input {
+            padding: 0.3rem;
+            /* border-radius: 0.4rem; */
+            margin-bottom: 1rem;
+        }
+
+        textarea {
+            padding: 1.9rem;
+        }
+
+        .contactBtn {
+            background-color: rgb(59, 57, 57);
+            color: white;
+            margin: 2rem 0;
+            padding: 0.3rem;
+            width: 20rem;
+        }
+
+        .nums {
+            padding: 0rem 1rem;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        .cartMessage {
+            padding: 0rem 7rem;
+            font-weight: bold;
+        }
+
+        .itemBox {
+            width: 15rem;
+        }
+
+        .subGranTotalBox {
+            position: relative;
+            bottom: 7rem;
+            display: flex;
+            gap: 10rem;
+        }
+
+        .words {
+            width: 55rem;
+        }
+
+        .prices {
+            width: 45rem;
+            margin: 0rem 1rem;
+            position: relative;
+            left: 4.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>**Q.1**</h1>
+    <div class="contactFormContainer">
+        <label for="name">Name:</label>
+        <input type="text" id="name" />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" />
+
+        <label for="message">Message:</label>
+        <textarea type="text" id="message"></textarea>
+
+        <button class="contactBtn">Submit</button>
+    </div>
+
+
+    <h1>**Q.2**</h1>
+    <div class="loginForm">
+
+        <h2 class="formText">Login</h2>
+        <div class="filld">
+            <label for="em"><strong>Email</strong></label>
+            <input type="email" id="em" class="fild" />
+
+
+            <label for="pas"><strong>Password</strong></label>
+            <input type="text" id="pas" class="fild" />
+
+            <button class="loginButton">Login</button>
+            <p class="text">Forgot Password?</p>
+        </div>
+
+    </div>
+
+    <h1>**Q.3**</h1>
+    <!-- <div class="gallaryContainer"> -->
+    <h1 class="headerText">Photo Gallery</h1>
+    <nav>
+        <ul class="navbar">
+            <li class="navItems"><a>All</a></li>
+            <li class="navItems"><a>Nature</a></li>
+            <li class="navItems"><a>Birds</a></li>
+            <li class="navItems"><a>Animals</a></li>
+        </ul>
+    </nav>
+    <div class="photoContainer">
+        <div class="photos">
+            <p class="name">Nature</p>
+        </div>
+
+        <div class="photos">
+            <p class="name">Birds</p>
+        </div>
+
+        <div class="photos">
+            <p class="name">Animals</p>
+        </div>
+
+    </div>
+    <!-- </div> -->
+
+
+
+    <h1>**Q.4**</h1>
+    <div class="pricingTablesContainer">
+        <div class="pricingTables">
+            <button class="tableButton">1 month Free</button>
+            <h2 class="planName">Basic Plan</h2>
+            <button class="priceBtn">$9.99/mo</button>
+            <hr />
+            <div class="tableInfo">
+                <p>Ad-free musing listening</p>
+                <p>Download 10k songs/ device</p>
+                <p>Login from 3 devices</p>
+                <button class="signUpBtn">Sign Up</button>
+            </div>
+        </div>
+
+        <div class="pricingTables">
+            <button class="tableButton">1 month Free</button>
+            <h2 class="planName">Pro Plan</h2>
+            <button class="priceBtn">$19.99/mo</button>
+            <hr />
+            <div class="tableInfo">
+                <p>Ad-free musing listening</p>
+                <p>Download 20k songs/ device</p>
+                <p>Login from 5 devices</p>
+                <button class="signUpBtn">Sign Up</button>
+            </div>
+        </div>
+
+
+        <div class="pricingTables">
+            <button class="tableButton">1 month Free</button>
+            <h2 class="planName"> Enterprise Plan</h2>
+            <button class="priceBtn">$59.99/mo</button>
+            <hr />
+            <div class="tableInfo">
+                <p>Ad-free musing listening</p>
+                <p>Download 40k songs/ device</p>
+                <p>Login from unlimited devices</p>
+                <button class="signUpBtn">Sign Up</button>
+            </div>
+        </div>
+    </div>
+
+
+    <h1>**Q.5**</h1>
+
+    <div class="reviewOrder">
+        <h1>Review Order</h1>
+        <div class="itemBox">
+            <h2>ITEM</h2>
+            <img src="https://placehold.co/50x50" alt="productImg">
+            <p>Limited addition cactus print bag 1 liter, green color</p>
+        </div>
+
+        <div class="quanTotalBox">
+            <div class="qty">
+                <h2>QTY</h2>
+                <p class="nums">1</p>
+            </div>
+
+            <div class="total">
+                <h2>TOTAL</h2>
+                <p class="nums">INR 999</p>
+            </div>
+        </div>
+
+        <div>
+            <div class="subGranTotalBox">
+                <div class="words">
+                    <p>Subtotal</p>
+                    <p>GST</p>
+                    <p><strong>Grand Total</strong></p>
+                </div>
+                <div class="prices">
+                    <p><strong>INR 999</strong></p>
+                    <p><strong>INR 179</strong></p>
+                    <p><strong>INR 1178</strong></p>
+                </div>
+            </div>
+            <div class="placeOrder">
+                <button class="placeBtn">PLACE ORDER</button>
+                <p class="cartMessage"><i>Cart Secured by Razorpay</i></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
